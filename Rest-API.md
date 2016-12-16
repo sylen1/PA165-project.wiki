@@ -52,7 +52,7 @@ curl -X PUT http://localhost:8080/pa165/rest/hotel/update/1
 ```
 for example
 ```
-curl -X PUT http://localhost:8080/pa165/rest/hotel/update/1 -d '{"name": "xxx",  "city": "xxx",  "street": "xxx",  "streetNumber": "xxx",  "email": "x@x.x",  "phoneNumber": "xxx", "rooms": []}' --header "Content-Type: application/json"
+curl -X PUT http://localhost:8080/pa165/rest/hotel/update/1 -d '{"name": "xxx",  "city": "xxx",  "street": "xxx",  "streetNumber": "xxx",  "email": "x@x.x",  "phoneNumber": "xxx"}' --header "Content-Type: application/json"
 
 ```
 hotel json:
